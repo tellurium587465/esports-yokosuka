@@ -1,9 +1,10 @@
-# Yokosuka eGeneration（YeG）Web サイト
+# Yokosuka eGeneration（YeG）旧公式サイト
 
-横須賀の eスポーツ推進団体 **YeG** の Web サイトと、団体の Discord サーバー向けに作った運営ボットのリポジトリです。
+横須賀の eスポーツ推進団体 **YeG** の旧公式サイトと、団体の Discord サーバー向けに作った運営ボットのリポジトリです。
 
-- このリポジトリの公開ページ: https://tellurium587465.github.io/esports-yokosuka/
-- 団体の現在の公式サイト: https://yokosukaegeneration.com/
+サイトは 2026-12 に新しいドメインへ移転しました。このリポジトリの公開ページ（https://tellurium587465.github.io/esports-yokosuka/）は、移転案内を表示して新しいサイトへ自動で移動します。
+
+- 現在の公式サイト: https://yokosukaegeneration.com/
 - YeSF 2026 特設ページ（VALORANT オフライン大会、2026-11-03 開催）: [`yesf/`](yesf/)
 
 ## 中身
